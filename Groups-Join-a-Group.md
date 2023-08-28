@@ -1,1 +1,0 @@
-Join group with group code
